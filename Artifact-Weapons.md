@@ -1,6 +1,7 @@
 # Information
 
 Artifact Weapons can be created using Artifact Cores
+
 WIP
 
 # Artifact Weapons
